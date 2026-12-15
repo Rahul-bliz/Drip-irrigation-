@@ -1,0 +1,6 @@
+{
+  "name": "Smart Irrigation System",
+  "description": "Next-generation IoT agricultural dashboard with automated soil moisture regulation, real-time telemetry, water conservation analytics, and presentation-ready hardware simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
